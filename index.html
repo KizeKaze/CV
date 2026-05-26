@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital CV</title>
+    <link rel="stylesheet" type="text/css" href="CSS/index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+  </head>
+  <body id="top">
+    <div class="page-container">
+    <nav>
+      <ul>
+        <li><a href="#summary">Summary</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact Me</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- Summary -->
+      <section id="summary" class="card">
+        <img src="imgs/Ray.jpg" height="250" alt="Image of Raymond" />
+        <h1>Raymond Williams</h1>
+        <div class="contact-info">
+          <p>Ray@raywebdev.com</p>
+          <p>(111)-222-3456</p>
+        </div>
+        <h2>Summary</h2>
+        <p>
+          I am a forklift operator who does coding once in a while. Life got in the way a lot and I am now in a good position to pivot my career away from
+          construction manufacturing to my dream of web development. I pair programmed with a Software Engineer as my mentor and he taught me a lot, but I do
+          not have the confidence of my foundation with the time off I have between what I learned and when I learned it. So I'm now attending Springboard
+          bootcamp to solidify what I know and jam my foot into the door of web development!
+        </p>
+      </section>
+
+      <!-- Show Springboard what languages I know or have touched on -->
+      <section id="skills" class="card">
+        <h2>Skill Set</h2>
+        <div id="column-container">
+          <div class="skill-column">
+            <h3>Languages</h3>
+            <ul>
+              <!-- Most in-depth knowledge with -->
+              <li>PHP</li>
+              <!-- Future back end language -->
+              <li>Python</li>
+              <li>Java</li>
+              <!-- Some knowledge in -->
+              <li>JavaScript</li>
+              <!-- Future knowledge in -->
+              <li>Node.js</li>
+              <li>HTML</li>
+            </ul>
+          </div>
+
+          <div class="skill-column">
+            <h3>Database</h3>
+            <ol>
+              <!-- Most in-depth Database language I know -->
+              <li>MySQL</li>
+              <li>MongoDB</li>
+              <li>PostgreSQL</li>
+            </ol>
+          </div>
+
+          <div class="skill-column">
+            <h3>Others</h3>
+            <!-- I have touched upon these, I don't have deep knowledge, but at a glance or some use case -->
+            <ul>
+              <li>GitHub</li>
+              <li>Vue.js</li>
+              <li>Unit Testing</li>
+              <li>CSS</li>
+              <li>APIs</li>
+              <li>SSH</li>
+              <li>Bootstrap</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Explain my projects -->
+      <section id="projects" class="card">
+        <h2>Projects</h2>
+        <div id="table-container">
+          <table>
+            <caption id="table_title">
+              Completed and Current Projects
+            </caption>
+            <thead>
+              <tr>
+                <th>Project Name</th>
+                <th>Tech Used</th>
+                <th>Proficiency</th>
+                <th>Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- First Project I have a lot of time in -->
+              <tr>
+                <td>Fast Food Simple</td>
+                <td>PHP, JavaScript, MySQL, HTML/CSS, Bootstrap, Vue.js, APIs</td>
+                <td>intermediate (overall)</td>
+                <td>Full-stack CRUD grocery app with user/admin roles, email receipts and secure cart logic</td>
+              </tr>
+              <!-- First Project with Springboard -->
+              <tr>
+                <td>Digital CV</td>
+                <td>HTML, CSS</td>
+                <td>intermediate</td>
+                <td>Simple HTML file evolving over time now with CSS</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3><a href="https://www.raywebdev.com/" target="_blank">Fast Food Grocery</a></h3>
+        <p>
+          A CRUD project with both a user and admin side. Allows users grocery shop via adding items, updating and deleting items. They can purchase items and
+          receive a receipt via email if they used a valid email. On the back end side, Database keeps track of purchased orders, when it happened, how much of
+          what and the price at that current time in history. Admins can add items and types of groceries and are restricted on what they can remove or update
+          if items are in users carts. The project has URL manipulation protection. This project has a
+          <a href="https://github.com/KizeKaze/fast-food-simple" target="_blank">GitHub</a> for version control
+        </p>
+      </section>
+
+      <!-- Explain my education -->
+      <section id="education" class="card">
+        <h2>Education</h2>
+        <ul>
+          <li>
+            Springboard
+            <ul>
+              <li><b>2026 - 2027</b></li>
+            </ul>
+          </li>
+          <li>
+            St. Cloud Technical and Community College
+            <ul>
+              <li><b>2015 - 2016</b></li>
+            </ul>
+          </li>
+          <li>
+            Big Lake High School
+            <ul>
+              <li><b>2000 - 2012</b></li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Integrate a form, minimim is form, label, input, textarea and a button, use necessary attributes such as required and the placeholder att to guide uses on what to input. -->
+
+      <section id="contact" class="card">
+        <div id="contact-container">
+        <h2>Freelance Project Contact</h2>
+        <!-- I would use POST since I'm sending user data, but for this demo I will use GET. -->
+        <form action="#" method="GET">
+          <label for="fname">First Name:</label>
+          <input type="text" name="fname" id="fname" placeholder="John" required />
+          <br />
+
+          <label for="lname">Last Name:</label>
+          <input type="text" name="lname" id="lname" placeholder="Doe" required />
+          <br />
+
+          <label for="email">Email:</label>
+          <input type="email" name="email" id="email" placeholder="Generic@email.com" required />
+          <br />
+
+          <label for="preferred_lang">Preferred Language Package?</label>
+          <br />
+
+          <select name="preferred_lang" id="preferred_lang" required>
+            <option value="">Select Language Package</option>
+            <option value="php_mysql">PHP + MySQL</option>
+            <option value="node_nosql">Node.js + NoSQL</option>
+            <option value="python_postgres">Python + PostgreSQL</option>
+            <option value="other">Other</option>
+          </select>
+          <br />
+
+          <label for="project_scope">-Project Scope-</label>
+          <br />
+          <textarea name="project_scope" id="project_scope" placeholder="What is your idea about?" rows="6" minlength="10" maxlength="500" required></textarea>
+          <br />
+          <button type="submit" id="form_submit">Submit</button>
+        </form>
+      </section>
+      </div>
+    </main>
+
+    <footer>
+      <!-- Adjusted links during skills survey exercise 1.3. Moved linkedin and github into footer and out of header nav -->
+      <hr />
+      <a href="https://www.linkedin.com/in/raymond-williams-16405a242/" target="_blank">LinkedIn</a>
+      <a href="https://github.com/KizeKaze" target="_blank">GitHub Profile</a>
+      <p>Thanks for taking a look!</p>
+      <a href="#top">Return to top</a>
+    </footer>
+    </div>
+  </body>
+</html>
